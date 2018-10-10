@@ -2,7 +2,7 @@
 Image interpolation is the process by which a small image is made larger by increasing the number of pixels comprising the small image. The task 1 of the assignment was to convert an image to grayscale and resize the new image by a scale factor of 3, using the nearest neighbour and bilinear interpolation, without using the built-in functions. At the beginning of the task, I read in the image to the script “I = imread('Zebra.jpg');” and converted the image into grayscale using “Igray = rgb2gray(I);”, Figure 1. 
 
 Figure 1
- 
+
 
 Afterwards, I got the size of the rows and columns of the image “[r,c] = size(Igray);”, which is needed when both of the interpolation methods are applied and created a variable called scale factor to resize the image “scale = [3 3];”.
 
